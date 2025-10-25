@@ -1,0 +1,18 @@
+Files in this repository:
+Makefile : use to assemble and link examples
+lights.s : assembly library to manipulate the LED array on the sense hat
+clear.s : example program to clear all the lights on the sense hat
+example.s : example program to color two pixels blue
+
+## Assembly Pi Monogram
+### Made by: Kathleen Higgins
+Date: Friday, October 24th
+Uses assembly language (ARMv8) to display two characters on the Raspberry Pi's SenseHat (in this case, it displays my initials). 
+
+### How to run:
+1. On a Raspberry Pi (in this case, I ssh'd into the Pi), cd into this directory. You will need to copy it from your downloads (or whatever folder you are storing it on locally) to your pi using `scp`, assuming that you're using ssh. 
+2. There are a lot of helper files in this directory. I've set up a makefile to make things easier. Run `make monogram` and `./monogram` to actually run the code on the Pi. 
+3. The code automatically closes the frame buffer and clears the screen (no infinite loops, yay).
+
+### Made for:
+Professor Roosen's 260 class (Machine Organization and Assembly Language). This was originally built entirely in the terminal, which I used to directly interface with the pi (using ssh). There may need to be some needed changes from how it is run on the pi versus any attempts to run it in VS Code or another IDE. 
